@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 477"
+  short_description: "回环分镜：把照片拆成暖白底上的圆角几何分镜，用一根回环细线串起并配勾选图注表"
+  default_prompt: "Use $xxd-panel-477 to turn my photo into Loop-Path Storyboard artwork."

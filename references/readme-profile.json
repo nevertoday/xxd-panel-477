@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 477｜Loop-Path Storyboard: keeps the photo above and redraws the lower half as a minimalist vector infographic on warm white. Subjects and objects become geometric symbols in staggered rounded frames of uniform monoline and flat shadowless fills, linked by one continuous looping thin line. Hue follows the photo: high-key pale achromatic shapes with a single vivid accent, crisp and restrained. A three-tier grid with wide margins and open whitespace pairs a top-left title naming an object, action or place with a ruled two-column checklist table below; exhibition-label type in any language, simplified Chinese when used. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-477 or asks for a loop-path storyboard, vector infographic or Swiss checklist poster from a photo.",
+  "short_description": "回环分镜：把照片拆成暖白底上的圆角几何分镜，用一根回环细线串起并配勾选图注表",
+  "zh-CN": {
+    "name": "回环分镜",
+    "tagline": "把照片拆成暖白底上的圆角几何分镜，用一根回环细线串起，底配勾选图注表。",
+    "look": "上半留着原照片，保持拍摄时的真实摄影风貌，主体、物件和现场样子都原样在那里。下半是暖白底色上的极简矢量信息图：把照片里的主体和物件提炼成几何符号，分放进错落的圆角分镜框里，用等线宽单线和无阴影平涂来画，再由一根连续回环的细线穿行串联各个框，把各帧连成一条动线；色相跟着照片走，锁定高调，大片是无彩色的淡块，只留一种高纯鲜亮的单色点亮关键节点，整体洁净通透、明朗克制。版面走上、中、下三段网格版心，重心落在中段分镜，上下文字块纵向均衡，四边留出清楚匀齐的页边距，图画和文字都不碰画边，下半的空白明显多于图文，空白处不添任何装饰。上方左对齐的大标题是这组里最大的字，取照片里的具体物件、动作或地点；底部是细横线排成的双栏表，左边放勾选记号，右边排单行图注，只写事实、不写感悟，文字不限语种，用到中文时一律用简体，字像展签上的字、跟着照片气质走，形成清爽理性的瑞士编辑版面。",
+    "traits": [
+      "暖白极简矢量信息图",
+      "错落圆角分镜框",
+      "连续回环串联细线",
+      "无彩淡块与单一鲜亮点",
+      "展签字体与勾选图注表"
+    ],
+    "good": [
+      "能拆出几样清楚物件或制作步骤的静物与食物：一桌茶具、浇水壶与盆栽、切片蛋糕、几只花瓶",
+      "浅亮底色里带一处鲜亮重点色的画面：白床上的猫和水果、草地上的热气球、浅墙前的红单车",
+      "结构分明的小场所或动作清楚的人：晴天小巷、拉着行李箱过走廊的人、摆满藤椅的咖啡馆"
+    ],
+    "poor": [
+      "想要多种鲜艳颜色、暗调氛围、光影阴影或写实画法的需求，下半只用高调淡块配单一鲜亮色和无阴影平涂",
+      "想要满幅填满画面、图文贴边，或在空白处加装饰的需求，下半的空白必须明显多于图文",
+      "暗沉模糊、挤满人群，或物件碎成一片分不清的照片，难以提炼成错落分镜里的几何符号",
+      "想在标题或图注里写抒情感悟，或要求使用繁体中文的需求，文字只记事实且中文一律用简体"
+    ]
+  },
+  "en": {
+    "name": "Loop-Path Storyboard",
+    "tagline": "Turns a photo into rounded storyboard frames linked by one looping line, with a checklist table below.",
+    "look": "The upper half keeps the photograph in its true photographic look, so the subject, objects and setting remain as photographed. The lower half is a minimalist vector infographic on a warm-white ground: the photo's subject and objects are distilled into geometric symbols placed inside staggered rounded storyboard frames, drawn in uniform monoline outlines and shadowless flat fills, with one continuous looping thin line threading through and linking the frames into a flowing path; the hue follows the photograph in a high-key palette built mostly from pale achromatic shapes and punctuated by a single vivid accent at key nodes, clean, translucent, bright and restrained. Laid out on a three-tier grid, the visual weight rests in the middle storyboard and balances vertically against the upper and lower text blocks, with clear, even margins on all four sides, nothing touching the edges, far more empty space than graphics across the lower half, and nothing decorative added to the empty areas. At the top sits a left-aligned title, the largest text in the group, naming a concrete object, action or place from the photo, and at the bottom sits a fine horizontal-ruled two-column table with checkmarks on the left and single-line factual captions on the right, with no sentimental reflections; text may be in any language, Chinese is in simplified characters when used, and the lettering reads like an exhibition label tuned to the photo's temperament, giving a crisp, rational Swiss editorial layout.",
+    "traits": [
+      "Warm-white vector infographic",
+      "Staggered rounded storyboard frames",
+      "Continuous looping connecting line",
+      "Pale neutrals and one vivid accent",
+      "Exhibition-label type and checklist table"
+    ],
+    "good": [
+      "Still lifes and food that split into clear objects or steps: a tea set, a watering can and pots, a sliced cake, a row of vases",
+      "Bright, airy scenes with one vivid colour accent: a cat and a piece of fruit on a white bed, a hot-air balloon on grass, a red bicycle by a pale wall",
+      "Small places with distinct parts, or a person with a clear action: a sunny lane, someone rolling a suitcase down a corridor, a sunlit cafe corner"
+    ],
+    "poor": [
+      "Requests for many vivid colours, dark moody lighting, shading or realism below, since the lower half stays high-key with pale neutrals, one vivid accent and shadowless flat fills",
+      "Requests for a packed full-bleed page, graphics touching the edge or ornament in the empty areas, since empty space must clearly outweigh graphics",
+      "Dim, blurry or crowded scenes with no separable objects, which cannot be distilled into geometric symbols across storyboard frames",
+      "Requests for sentimental reflections in the title or captions, or for traditional Chinese characters, since copy stays factual and Chinese uses simplified characters"
+    ]
+  },
+  "ja": {
+    "name": "ループ線のコマ図",
+    "tagline": "写真の要素を暖白地の角丸コマにまとめ、一本のループ線でつなぎ、下にチェック表を添えます。",
+    "look": "上半分は元の写真のまま、撮られたときの自然な見え方を保ち、主体も物もその場の様子もそのまま残ります。下半分は暖白の地に描くミニマルなベクター図解で、写真の主体と物を幾何学の記号にまとめ、段差をつけて並べた角丸のコマ枠に収め、均一な太さの単線と影のない平塗りで描き、一本の連続したループ状の細線が各枠を縫いながらつないで動線を作り、色相は写真に合わせてハイキーに保ち、無彩色の淡い面を主に鮮やかな一色だけを要所に効かせて、清らかで透き通り、明るく控えめにまとめます。版面は上・中・下の三段グリッドで組み、重心は中段のコマに置いて上下の文字と縦につり合いを取り、四辺に均等で明確な余白を保って図も文字も縁に触れさせず、下半分は図や文字より余白のほうがずっと広く、空き地に飾りは足しません。上には組の中でいちばん大きい左揃えの題を写真の具体的な物や動作や場所から取り、下には細い横罫の二欄表を置いて左にチェック印、右に一行の事実キャプションを並べ、感想は書かず、言語は自由で中国語を使うときは簡体字とし、展示ラベルのように写真の気質に沿う文字で、すっきり理知的なスイス・エディトリアルの誌面に整えます。",
+    "traits": [
+      "暖白地のベクター図解",
+      "段差のある角丸コマ枠",
+      "一本の連続ループ細線",
+      "無彩の淡面と鮮やかな一色",
+      "展示ラベル書体とチェック表"
+    ],
+    "good": [
+      "いくつかの物や手順に分けられる静物や食べ物：茶器一式、じょうろと鉢植え、切り分けたケーキ、並ぶ花瓶",
+      "明るく淡い中に鮮やかな一色が映える場面：白いベッドの猫と果物、芝生の気球、淡い壁の前の赤い自転車",
+      "要素がはっきりした小さな場所や動きの分かる人：晴れた路地、スーツケースを引いて廊下を歩く人、陽の差すカフェの角"
+    ],
+    "poor": [
+      "多色づかい、暗い雰囲気、陰影、写実的な描写がほしい場合（下半分はハイキーの淡い面と鮮やかな一色、影のない平塗りだけです）",
+      "画面いっぱいに詰め込みたい、縁に付けたい、余白に飾りを足したい場合（余白が図と文字よりずっと広くなります）",
+      "暗くてぼやけた写真、人混み、細かい物が散らばって分けられない写真（コマ枠の幾何学記号にまとめにくくなります）",
+      "題や注に感想や詩的な言葉を書きたい場合、または繁体字を使いたい場合（事実だけを記し、中国語は簡体字になります）"
+    ]
+  },
+  "ko": {
+    "name": "고리선 스토리보드",
+    "tagline": "사진 속 요소를 따뜻한 흰 바탕의 둥근 컷으로 나누어 고리선으로 잇고, 아래에 체크 표를 놓습니다.",
+    "look": "위쪽은 원래 사진 그대로여서 찍힌 당시의 사실적인 사진 모습이 남고, 주체와 물건과 현장 분위기가 고스란히 유지됩니다. 아래쪽은 따뜻한 흰 바탕 위의 미니멀한 벡터 인포그래픽으로, 사진 속 주체와 사물을 기하학 기호로 간추려 어긋나게 배치한 둥근 모서리 컷 프레임에 나누어 담고, 굵기가 일정한 단선과 그림자 없는 평면 채색으로 그리며, 끊어지지 않는 가느다란 고리선 한 줄이 각 프레임을 꿰어 이어 동선을 만들고, 색상은 사진을 따르되 밝은 하이키로 묶어 무채색의 옅은 면을 주로 두고 채도 높은 한 가지 색으로만 핵심 지점을 밝혀 맑고 투명하며 명랑하고 절제된 인상을 줍니다. 판면은 위·가운데·아래 세 단 그리드로 짜여 무게중심이 가운데 컷에 놓이고 위아래 글 덩어리가 세로로 균형을 이루며, 네 가장자리에 또렷하고 고른 여백을 두어 그림과 글자가 화면 끝에 닿지 않고, 아래쪽 화면은 그림과 글보다 빈 여백이 훨씬 넓으며 빈 곳에는 어떤 장식도 덧붙이지 않습니다. 위에는 묶음에서 가장 큰 왼쪽 정렬 제목이 사진 속 구체적인 물건이나 동작 또는 장소에서 뽑혀 올라가고, 아래에는 가는 가로줄로 나눈 두 칸 표가 놓여 왼쪽에 체크 표시, 오른쪽에 한 줄짜리 사실 설명이 들어가며 감상은 적지 않고, 글자는 어떤 언어든 쓸 수 있으며 중국어를 쓸 때는 간체자로 통일하고, 전시 라벨처럼 사진의 기질에 맞춘 글자꼴로 산뜻하고 이성적인 스위스 편집 지면을 이룹니다.",
+    "traits": [
+      "따뜻한 흰 바탕 벡터 인포그래픽",
+      "어긋난 둥근 모서리 컷 프레임",
+      "연속 고리선 동선 연결",
+      "무채 옅은 면과 단일 강조색",
+      "전시 라벨 서체와 체크 도표"
+    ],
+    "good": [
+      "여러 사물이나 단계로 나눌 수 있는 정물과 음식: 다기 한 벌, 물뿌리개와 화분, 조각 케이크, 나란히 놓인 꽃병",
+      "밝고 옅은 바탕에 선명한 강조색이 하나 살아 있는 장면: 흰 침대 위의 고양이와 과일, 잔디 위의 열기구, 옅은 벽 앞의 빨간 자전거",
+      "요소가 또렷한 작은 장소나 동작이 분명한 사람: 맑은 날 골목, 여행가방을 끌고 복도를 걷는 사람, 햇볕 드는 카페 한쪽"
+    ],
+    "poor": [
+      "여러 선명한 색, 어두운 분위기, 그림자와 명암, 사실적 묘사를 원하는 경우(아래쪽은 하이키 옅은 면과 단일 강조색, 그림자 없는 평면 칠만 씁니다)",
+      "화면을 꽉 채우거나 가장자리에 붙이거나 빈칸에 장식을 넣고 싶은 경우(아래쪽은 여백이 그림과 글보다 훨씬 넓어야 합니다)",
+      "어둡고 흐리거나 인파로 붐비고 물건이 잘게 섞여 구분되지 않는 사진(분할 컷 속 기하학 기호로 추리기 어렵습니다)",
+      "제목이나 설명에 감상적인 문구를 넣거나 중국어 번체를 쓰고 싶은 경우(사실만 적고 중국어는 간체만 씁니다)"
+    ]
+  },
+  "ar": {
+    "name": "إطارات المسار الملتف",
+    "tagline": "يحوّل عناصر الصورة إلى إطارات مستديرة متدرجة يصلها خط ملتف واحد، مع جدول تحقق مسطّر في الأسفل.",
+    "look": "يبقى النصف العلوي الصورة الأصلية بمظهرها الفوتوغرافي الحقيقي، فيحافظ على الموضوع والأشياء وملامح المشهد كما التُقطت. أما النصف السفلي فيقدّم رسماً معلوماتياً متجهياً شديد الاختزال على أرضية بيضاء دافئة: تُستخلص عناصر الصورة وأشياؤها في رموز هندسية موزّعة داخل إطارات قصصية مستديرة الزوايا ومتدرجة المواضع، مرسومة بخط أحادي متساوي السماكة وملء مسطح بلا ظلال، ويخترقها خط رفيع ملتف متصل يربط الإطارات في مسار انسيابي، بينما يتبع اللون الصورة في إضاءة عالية ساطعة يغلب عليها المساحات اللالونية الباهتة مع لون واحد زاهٍ عالي النقاء يبرز نقاط الارتكاز، في مظهر نقي شفاف مشرق ومتزن. يُبنى التكوين على شبكة من ثلاث طبقات يستقر فيها الثقل البصري في الوسط ويتوازن عمودياً مع كتلتي النص في الأعلى والأسفل، مع هوامش واضحة متساوية من الجهات الأربع لا يلامس فيها رسم ولا نص الحافة، وتفوق المساحة الفارغة في النصف السفلي مساحة الرسم والنص بوضوح من دون أي زخرفة في الفراغ. في الأعلى عنوان محاذٍ لليسار هو أكبر نص في المجموعة، يُستمد من شيء أو حركة أو مكان محدد في الصورة، وفي الأسفل جدول من عمودين بخطوط أفقية دقيقة يضع علامات تحقق في اليسار وشروحاً واقعية من سطر واحد في اليمين بلا خواطر وجدانية؛ ويجوز أن يكون النص بأي لغة، وتُكتب الصينية عند استخدامها بالحروف المبسّطة، بحروف تشبه بطاقة معرض توافق مزاج الصورة في إخراج تحريري سويسري صافٍ وعقلاني.",
+    "traits": [
+      "رسم معلوماتي متجهي على أبيض دافئ",
+      "إطارات قصصية مستديرة متدرجة",
+      "خط رفيع ملتف يربط الإطارات",
+      "مساحات محايدة ولون زاهٍ واحد",
+      "حروف بطاقة معرض وجدول تحقق"
+    ],
+    "good": [
+      "طبيعة صامتة وأطعمة تنقسم إلى أشياء أو خطوات واضحة: طقم شاي، إبريق سقي وأصص، كعكة مقطّعة، صف مزهريات",
+      "مشاهد مشرقة فاتحة فيها نقطة لون زاهٍ واحدة: قطة وفاكهة على سرير أبيض، منطاد فوق عشب، دراجة حمراء أمام جدار فاتح",
+      "أماكن صغيرة واضحة العناصر أو شخص بحركة محددة: زقاق مشمس، شخص يجرّ حقيبة في ممر، ركن مقهى مشرق"
+    ],
+    "poor": [
+      "طلب ألوان زاهية متعددة أو أجواء معتمة أو ظلال وتدرجات أو رسم واقعي، إذ يلتزم النصف السفلي بإضاءة عالية ومساحات محايدة ولون زاهٍ واحد وملء مسطح بلا ظلال",
+      "طلب صفحة مزدحمة ممتلئة حتى الحافة أو زخارف في الفراغ، إذ يجب أن تفوق المساحة الفارغة الرسوم والنص بوضوح",
+      "صور معتمة أو ضبابية أو مزدحمة بالناس والأشياء المتشابكة التي يصعب تلخيصها في رموز هندسية داخل إطارات متدرجة",
+      "طلب خواطر وجدانية في العنوان أو الشروح أو استخدام الصينية التقليدية، فالنص يقتصر على الوقائع وتُكتب الصينية بالحروف المبسّطة"
+    ]
+  }
+}
