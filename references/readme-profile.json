@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 477｜Loop-Path Storyboard: keeps the photo above and redraws the lower half as a minimalist vector infographic on warm white. Subjects and objects become geometric symbols in staggered rounded frames of uniform monoline and flat shadowless fills, linked by one continuous looping thin line. Hue follows the photo: high-key pale achromatic shapes with a single vivid accent, crisp and restrained. A three-tier grid with wide margins and open whitespace pairs a top-left title naming an object, action or place with a ruled two-column checklist table below; exhibition-label type in any language, simplified Chinese when used. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-477 or asks for a loop-path storyboard, vector infographic or Swiss checklist poster from a photo.",
-  "short_description": "回环分镜：把照片拆成暖白底上的圆角几何分镜，用一根回环细线串起并配勾选图注表",
+  "short_description": "一串圆角框·无阴影平涂·打勾核对单：把照片拆成暖白底上的圆角几何分镜，用一根回环细线串起并配勾选图注表",
   "zh-CN": {
-    "name": "回环分镜",
+    "name": "一串圆角框·无阴影平涂·打勾核对单",
+    "old_name": "回环分镜",
+    "open": "像在开箱验货，物件拆进圆角方格，由一根细线串起来，底下还附着打勾清单。",
+    "points": [
+      {
+        "title": "荧光绿美甲管了茶席",
+        "text": "倒茶那张最跳的荧光黄绿，是从倒茶人的指甲油上借来的。灰褐茶具配着荧光绿对勾，严肃茶席撞上时髦美甲。这抹跳色打破了灰褐底调的沉闷，正经图解平白多了喜感。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "把大片白底留给线绕弯",
+        "text": "剪刀和线轴那张，橙线从左边进来，串起软尺和线轴，绕到剪刀边打个圈，又往下兜到缝衣针底下。软尺的刻度、线轴的缠纹都收在格子里，外头空着留给这根线绕弯，工具再多也不挤。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "先把物件分开画进淡色圆角框，无阴影平涂。再用一根回环细线穿框连成动线。最后挑原图最亮的一色点在节点上，其余放淡。",
+    "trick_prompt": "把物件画成无阴影平涂符号，分放错落淡色圆角框；一根回环细线穿框成动线，单色点亮节点，底配打勾清单。",
+    "when": "照片里有几样物件能拆开讲时用：手冲器具、针线剪刀，或带灯的卧室一角。",
     "tagline": "把照片拆成暖白底上的圆角几何分镜，用一根回环细线串起，底配勾选图注表。",
     "look": "上半留着原照片，保持拍摄时的真实摄影风貌，主体、物件和现场样子都原样在那里。下半是暖白底色上的极简矢量信息图：把照片里的主体和物件提炼成几何符号，分放进错落的圆角分镜框里，用等线宽单线和无阴影平涂来画，再由一根连续回环的细线穿行串联各个框，把各帧连成一条动线；色相跟着照片走，锁定高调，大片是无彩色的淡块，只留一种高纯鲜亮的单色点亮关键节点，整体洁净通透、明朗克制。版面走上、中、下三段网格版心，重心落在中段分镜，上下文字块纵向均衡，四边留出清楚匀齐的页边距，图画和文字都不碰画边，下半的空白明显多于图文，空白处不添任何装饰。上方左对齐的大标题是这组里最大的字，取照片里的具体物件、动作或地点；底部是细横线排成的双栏表，左边放勾选记号，右边排单行图注，只写事实、不写感悟，文字不限语种，用到中文时一律用简体，字像展签上的字、跟着照片气质走，形成清爽理性的瑞士编辑版面。",
     "traits": [
